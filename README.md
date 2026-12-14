@@ -1,3 +1,5 @@
+> 📦 **Archived.** JuliaCon 2019 proceedings materials, kept for reference. The package itself lives on at [GlobalSearchRegression.jl](https://github.com/ParallelGSReg/GlobalSearchRegression.jl).
+
 # JuliaCon 2019 Proceedings
 ## GlobalSearchRegression.jl: Building bridges between Machine Learning and Econometrics in Fat-Data scenarios
 
